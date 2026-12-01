@@ -277,6 +277,6 @@ ghcr.io/flaresolverr/flaresolverr:latest
 ghcr.io/recyclarr/recyclarr:latest
 ghcr.io/unpackerr/unpackerr:latest
 golift/notifiarr:latest
-ghcr.io/jorenn92/maintainerr:latest
+ghcr.io/maintainerr/maintainerr:latest
 kometateam/kometa:latest
 ```
